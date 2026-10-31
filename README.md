@@ -41,8 +41,7 @@ Public builds where I push agentic AI, voice, and memory further.
 | [ai-meeting-assistant-app](https://github.com/umer-2k1/ai-meeting-assistant-app) | AI meeting copilot with real-time transcription, streaming RAG chat, and automatic summaries and action items, running on a local SQLite vector store with no external database |
 | [family-care-agent](https://github.com/umer-2k1/family-care-agent) | Turns family health records and voice notes into user-confirmed care plans, tracks medications, and sends WhatsApp reminders |
 | [ambra-revenue-guard](https://github.com/umer-2k1/ambra-revenue-guard) | Learns from resolved insurance denials, stores the patterns in vector memory, and flags risky claims before you submit |
-| [context-scout](https://github.com/umer-2k1/context-scout) | Autonomous competitive-intelligence agent: a ReAct loop that decides which web, brand, and news endpoints to call, then synthesizes a structured report |
-| [opencal-agents](https://github.com/umer-2k1/opencal-agents) | Local-first calendar built for AI coding agents (Tauri + React) |
+| [opencal-agents](https://github.com/umer-2k1/opencal-agents) | A calendar for your AI coding agents (Claude Code, Codex, Cursor): see every session on one timeline and schedule work by dropping tasks on the grid, the scheduler fires each job when capacity frees up |
 | [job-automation-n8n](https://github.com/umer-2k1/job-automation-n8n) | Autonomous n8n + LLM pipeline that tailors a resume from a job description overnight, saving 90%+ of manual time |
 | [pixel-buddies](https://github.com/umer-2k1/pixel-buddies) | Animated desktop buddies that remind you to drink water, built with Electron |
 | [FileWheel](https://github.com/umer-2k1/FileWheel) | Fast, private, 100% local file converter and toolbox for macOS, Windows, and Linux |
