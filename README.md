@@ -1,117 +1,56 @@
-<h1 align="center">Hi 👋, I'm Umer</h1>
-<h3 align="center">A Passion Driven Full Stack AI Engineer 🤖</h3>
+# Hi, I'm Umer 👋
 
-<p align="center">I build intelligent systems that think, act, and automate 🌐 — designing AI agents, orchestrating LLM-powered workflows, and shipping end-to-end applications that turn cutting-edge AI into real-world impact 🛠️. I love exploring the frontier of Agentic AI 💻 and leveraging it to build cool stuffs.</p>
+### AI Engineer, Full-Stack Product · Agents · RAG · Voice AI
 
-<p align="center">
+📍 Karachi, Pakistan · Remote across US (EST/PST) and EU time zones · 📫 Open to AI Engineer roles
 
-  <!--<img src="https://img.shields.io/badge/Languages-JavaScript | Typescript | Node | React -blue.svg" alt="umermemon's languages" /> -->
-  <!--<br/>-->
-
- <img src="https://komarev.com/ghpvc/?username=umermemon4648&label=Profile%20views&color=0e75b6&style=flat" alt="umermemon" /> 
- <br/>
-
-  <!--<img alt="Profile followers" src="https://img.shields.io/github/followers/umer-2k1"> -->
-
+<p>
+  <a href="https://www.linkedin.com/in/mumer2001/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://umer2k1.com/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.youtube.com/@buildarcAi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/buildarc.ai/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://twitter.com/Umer_Memon16"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
+  <a href="mailto:mumer.2k1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+I build LLM systems that move real numbers, not demos. I took **Refill Arena** from 0 to $1M+ ARR and 100K+ monthly users, and I build pediatric health AI whose voice intake cut triage time 45% and whose RAG guardrails cut hallucinated recommendations 35%. I own the full lifecycle: retrieval, prompts, guardrails, deployment, and monitoring. I build in public as **buildarc.ai** on [YouTube](https://www.youtube.com/@buildarcAi) and [Instagram](https://www.instagram.com/buildarc.ai/).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Agents-000000?style=for-the-badge&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-</p>
+## 📈 Outcomes
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,docker,aws,fastapi,mongodb,githubactions" />
-</p>
+| $1M+ ARR | 100K+ | 45% | 35% | 40% |
+|:---:|:---:|:---:|:---:|:---:|
+| Refill Arena, 0→1 | monthly active users | faster pediatric triage | fewer hallucinated recommendations | higher user engagement |
 
+## 🚀 What I've Shipped
 
- 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-<br><br>
+| Product | Outcome | What it is |
+|---|---|---|
+| **Refill Arena** | $1M+ ARR, 100K+ MAU, 3,200+ brands, 190+ countries, 95% uptime | Founding engineer on an e-commerce refill and subscription platform, built 0→1: backend infrastructure, data models, and scalable APIs |
+| **Little Angel Medical** | 45% faster triage, 35% fewer hallucinated recommendations, fewer clinician escalations | Pediatric health AI across the US and Canada: computer vision and deep learning for at-home child health monitoring, a graph-based agentic memory over health records, and a real-time voice AI intake agent with RAG guardrails (citation checks, confidence thresholds, clinician fallback) |
+| **AI Wellness Platform + Virtual Trainer** | 40% higher user engagement | LangChain + RAG pipelines on Apple HealthKit data that generate personalized nutrition and workout plans, plus an AI Virtual Trainer agent with agentic reasoning |
+| **Agentic Transcription Pipeline** | Automated analysis that previously required manual review | AWS SQS to LLM agentic workflow that ingests 1hr+ BPO call transcriptions and runs analysis at scale |
 
-- 🤖 I’m currently building **AI Agents, Agentic Workflows & Autonomous Systems**
+## 🧪 Side Quests
 
-- 🧠 I specialize in **LLMs, RAG, AI Automation and Intelligent Systems**
+Public builds where I push agentic AI, voice, and memory further.
 
-- 👨‍💻 Explore my projects—all available at my <a href="https://umer2k1.com/" target="_blank">Portfolio</a>
+| Project | What it does |
+|---|---|
+| [agentic-ai-examples](https://github.com/umer-2k1/agentic-ai-examples) | Agentic AI patterns in public: browser automation, MCP, RAG, memory, tool calling, and multi-agent workflows, from simple agents to production systems |
+| [family-care-agent](https://github.com/umer-2k1/family-care-agent) | Turns family health records and voice notes into user-confirmed care plans, tracks medications, and sends WhatsApp reminders |
+| [ambra-revenue-guard](https://github.com/umer-2k1/ambra-revenue-guard) | Learns from resolved insurance denials, stores the patterns in vector memory, and flags risky claims before you submit |
+| [voker-agent-demo](https://github.com/umer-2k1/voker-agent-demo) | Voice-agent observability: transcripts, failed tool calls, latency, handoffs, and likely root causes on one timeline |
+| [SpeakMind](https://github.com/umer-2k1/SpeakMind) | Real-time voice assistant that executes tasks across Gmail, Google Calendar, and Slack |
+| [job-automation-n8n](https://github.com/umer-2k1/job-automation-n8n) | Autonomous n8n + LLM pipeline that tailors a resume from a job description overnight, saving 90%+ of manual time |
 
-- 💬 Ask me about **AI Agents, LLMs, LangChain, RAG, and Full Stack AI (Next, NodeJS, Nest)**
+Also: [opencal-agents](https://github.com/umer-2k1/opencal-agents) (local-first calendar for AI coding agents), [FileWheel](https://github.com/umer-2k1/FileWheel) (private, 100% local file converter), [token-ledger](https://github.com/umer-2k1/token-ledger) (local token tracker).
 
-- 📫 How to reach me **mumer.2k1@gmail.com**
+## 🛠️ Stack
 
-- ⚡ Fun fact **I teach machines to think, then let them do the work**
+Python · TypeScript · LangGraph · LangChain · RAG · MCP · Voice AI · FastAPI · NestJS · Node.js · PostgreSQL · Redis · Docker · AWS
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/mumer2001/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mumer2001" height="30" width="40" /></a>
-</p>
+## 🤝 Connect
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+[Portfolio](https://umer2k1.com/) · [LinkedIn](https://www.linkedin.com/in/mumer2001/) · [YouTube](https://www.youtube.com/@buildarcAi) · [Instagram](https://www.instagram.com/buildarc.ai/) · [X](https://twitter.com/Umer_Memon16) · [Email](mailto:mumer.2k1@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-
-- AI / Agentic
-<p align="left">
-  <img src="https://img.shields.io/badge/AI%20Agents-000000?style=for-the-badge&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logo=databricks&logoColor=white" />
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python" />
-  </a>
-</p>
-
-- Frontend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,electron,redux,tailwind,materialui" />
-  </a>
-</p>
-
-- Backend
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask" /> 
-  </a>
-</p>
-
-- Database
-<p align="left"> 
- <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=mongodb,postgresql" />
- </a>
-</p>
-
-- Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,npm,docker,aws,vscode,pycharm,postman,linux" />
-  </a>
-</p>
-
-<br/>
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
- 
-
-<div align="center">
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=umer-2k1&theme=one_dark_pro&hide_border=true" alt="umer-2k1" /></p>
-<div/> 
-
-<br><br>
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-
-<!--<h3 align="left">Activity:</h3>-->
-
-<!-- ![Umers's Graph](https://github-readme-activity-graph.vercel.app/graph?username=umer-2k1&custom_title=Umer's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
-<br><br> -->
-
-<!--<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">-->
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
- 
+If your team is hiring an AI engineer who ships outcomes end to end, my DMs are open.
