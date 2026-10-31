@@ -26,7 +26,7 @@ I build LLM systems that move real numbers, not demos. I took **Refill Arena** f
 | Product | Outcome | What it is |
 |---|---|---|
 | **Refill Arena** | $1M+ ARR, 100K+ MAU, 3,200+ brands, 190+ countries, 95% uptime | Founding engineer on an e-commerce refill and subscription platform, built 0→1: backend infrastructure, data models, and scalable APIs |
-| **Little Angel Medical** | 45% faster triage, 35% fewer hallucinated recommendations, fewer clinician escalations | Pediatric health AI across the US and Canada: computer vision and deep learning for at-home child health monitoring, a graph-based agentic memory over health records, and a real-time voice AI intake agent with RAG guardrails (citation checks, confidence thresholds, clinician fallback) |
+| **Little Angel Medical** | 45% faster triage, 35% fewer hallucinated recommendations, fewer clinician escalations | Founding engineer and FDE leading development of a pediatric health AI platform across the US and Canada: computer vision and deep learning for at-home child health monitoring, a graph-based agentic memory over health records, and a real-time voice AI intake agent with RAG guardrails (citation checks, confidence thresholds, clinician fallback) |
 | **AI Wellness Platform + Virtual Trainer** | 40% higher user engagement | LangChain + RAG pipelines on Apple HealthKit data that generate personalized nutrition and workout plans, plus an AI Virtual Trainer agent with agentic reasoning |
 | **Agentic Transcription Pipeline** | Automated analysis that previously required manual review | AWS SQS to LLM agentic workflow that ingests 1hr+ BPO call transcriptions and runs analysis at scale |
 
@@ -36,14 +36,16 @@ Public builds where I push agentic AI, voice, and memory further.
 
 | Project | What it does |
 |---|---|
-| [agentic-ai-examples](https://github.com/umer-2k1/agentic-ai-examples) | Agentic AI patterns in public: browser automation, MCP, RAG, memory, tool calling, and multi-agent workflows, from simple agents to production systems |
+| [memora-ai](https://github.com/umer-2k1/memora-ai) | Persistent memory layer that spans every AI tool you use (ChatGPT, Claude, Cursor), built on a hybrid graph-vector engine so your agents stop starting from zero |
+| [voker-agent-demo](https://github.com/umer-2k1/voker-agent-demo) | Voice-agent observability: transcripts, failed tool calls, latency, handoffs, and likely root causes on one evidence-backed timeline, accessible over MCP |
+| [ai-meeting-assistant-app](https://github.com/umer-2k1/ai-meeting-assistant-app) | AI meeting copilot with real-time transcription, streaming RAG chat, and automatic summaries and action items, running on a local SQLite vector store with no external database |
 | [family-care-agent](https://github.com/umer-2k1/family-care-agent) | Turns family health records and voice notes into user-confirmed care plans, tracks medications, and sends WhatsApp reminders |
 | [ambra-revenue-guard](https://github.com/umer-2k1/ambra-revenue-guard) | Learns from resolved insurance denials, stores the patterns in vector memory, and flags risky claims before you submit |
-| [voker-agent-demo](https://github.com/umer-2k1/voker-agent-demo) | Voice-agent observability: transcripts, failed tool calls, latency, handoffs, and likely root causes on one timeline |
-| [SpeakMind](https://github.com/umer-2k1/SpeakMind) | Real-time voice assistant that executes tasks across Gmail, Google Calendar, and Slack |
+| [context-scout](https://github.com/umer-2k1/context-scout) | Autonomous competitive-intelligence agent: a ReAct loop that decides which web, brand, and news endpoints to call, then synthesizes a structured report |
+| [opencal-agents](https://github.com/umer-2k1/opencal-agents) | Local-first calendar built for AI coding agents (Tauri + React) |
 | [job-automation-n8n](https://github.com/umer-2k1/job-automation-n8n) | Autonomous n8n + LLM pipeline that tailors a resume from a job description overnight, saving 90%+ of manual time |
-
-Also: [opencal-agents](https://github.com/umer-2k1/opencal-agents) (local-first calendar for AI coding agents), [FileWheel](https://github.com/umer-2k1/FileWheel) (private, 100% local file converter), [token-ledger](https://github.com/umer-2k1/token-ledger) (local token tracker).
+| [pixel-buddies](https://github.com/umer-2k1/pixel-buddies) | Animated desktop buddies that remind you to drink water, built with Electron |
+| [FileWheel](https://github.com/umer-2k1/FileWheel) | Fast, private, 100% local file converter and toolbox for macOS, Windows, and Linux |
 
 ## 🛠️ Stack
 
