@@ -7,8 +7,8 @@
 <p>
   <a href="https://www.linkedin.com/in/mumer2001/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://umer2k1.com/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.youtube.com/@buildarcAi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/buildarc.ai/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@buildarcAi"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://twitter.com/Umer_Memon16"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
   <a href="mailto:mumer.2k1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -51,6 +51,6 @@ Python · TypeScript · LangGraph · LangChain · RAG · MCP · Voice AI · Fast
 
 ## 🤝 Connect
 
-[Portfolio](https://umer2k1.com/) · [LinkedIn](https://www.linkedin.com/in/mumer2001/) · [YouTube](https://www.youtube.com/@buildarcAi) · [Instagram](https://www.instagram.com/buildarc.ai/) · [X](https://twitter.com/Umer_Memon16) · [Email](mailto:mumer.2k1@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mumer2001/) · [Portfolio](https://umer2k1.com/) · [Instagram](https://www.instagram.com/buildarc.ai/) · [YouTube](https://www.youtube.com/@buildarcAi) · [X](https://twitter.com/Umer_Memon16) · [Email](mailto:mumer.2k1@gmail.com)
 
 If your team is hiring an AI engineer who ships outcomes end to end, my DMs are open.
