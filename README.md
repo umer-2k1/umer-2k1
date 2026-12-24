@@ -17,9 +17,15 @@ I build LLM systems that move real numbers, not demos. I took **Refill Arena** f
 
 ## 📈 Outcomes
 
-| $1M+ ARR | 100K+ | 45% | 35% | 40% |
-|:---:|:---:|:---:|:---:|:---:|
-| Refill Arena, 0→1 | monthly active users | faster pediatric triage | fewer hallucinated recommendations | higher user engagement |
+<table>
+  <tr>
+    <td align="center" width="20%"><h3>$1M+ ARR</h3>Refill Arena,<br>built 0→1</td>
+    <td align="center" width="20%"><h3>100K+</h3>monthly<br>active users</td>
+    <td align="center" width="20%"><h3>45%</h3>faster<br>pediatric triage</td>
+    <td align="center" width="20%"><h3>35%</h3>fewer hallucinated<br>recommendations</td>
+    <td align="center" width="20%"><h3>40%</h3>higher<br>user engagement</td>
+  </tr>
+</table>
 
 ## 🚀 What I've Shipped
 
